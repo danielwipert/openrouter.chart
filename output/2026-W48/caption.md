@@ -4,9 +4,9 @@ Templates are in captions/. Edit the wording before posting.
 
 ## weights_share
 
-Open-weight models now carry 80% of tokens on OpenRouter.
+Open-weight models now carry 81% of tokens on OpenRouter.
 
-That's down 3.6 points since last week. Open-weight models passed 50% in the week of Apr 27 and have stayed above it since. The peak in the last 52 weeks was 83%.
+That's down 3.7 points since last week. Open-weight models passed 50% in the week of Apr 27 and have stayed above it since. The peak in the last 52 weeks was 84%.
 
 What's driving it: DeepSeek, Tencent and Z.ai lead the open-weight models this week.
 
@@ -17,11 +17,11 @@ Source: OpenRouter (openrouter.ai/rankings), as of Nov 30, 2026.
 
 ## company_leaderboard
 
-DeepSeek leads the named AI labs on OpenRouter with 48.5% of tokens (up 9.4 points vs 4 weeks ago).
+DeepSeek leads the named AI labs on OpenRouter with 48.4% of tokens (up 9.3 points vs 4 weeks ago).
 
 Top 5 for the week of Nov 23 to Nov 29, 2026:
-1. DeepSeek: 48.5% (up 9.4 points)
-2. Tencent: 13.2% (up 6.5 points)
+1. DeepSeek: 48.4% (up 9.3 points)
+2. Tencent: 13.1% (up 6.4 points)
 3. Z.ai: 7.0% (down 4.1 points)
 4. OpenAI: 5.6% (down 5.3 points)
 5. Anthropic: 5.4% (down 1.6 points)
@@ -78,7 +78,7 @@ Source: OpenRouter (openrouter.ai/rankings), as of Nov 30, 2026.
 
 ## country_leaderboard
 
-Chinese labs carry 76.8% of OpenRouter tokens.
+Chinese labs carry 76.6% of OpenRouter tokens.
 
 [One or two sentences on why it matters.]
 

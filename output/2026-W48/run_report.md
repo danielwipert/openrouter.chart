@@ -1,27 +1,26 @@
-# NOT READY TO POST (2026-W48)
+# READY TO POST (2026-W48)
 
-- **FAIL** Labels complete: Unknown company: 0.02% of top-50 tokens, weights: 0.02% of top-50 tokens, country: 0.02% of top-50 tokens, family: 0.02% of top-50 tokens, size: 0.02% of top-50 tokens. Fill in registry/models.csv for: liquid/d1-ultra-20261015
+- **PASS** Labels complete: Zero unknown values on company, weights, country, family, release_date, price_tier, reasoning, input_type, size
 - **PASS** Sources complete: Every label has a source
 - **PASS** Same input, same output: Re-aggregating the same data gave identical numbers
-- **PASS** Long tail disclosed: Top-50 coverage for the footer: 94.5%
-- **PASS** Coverage: Labeled tokens are 94.5% of all tokens in the latest week (warn under 80%)
-- **PASS** Big jump: Open share moved -3.6 points in the latest week (warn over 10)
+- **PASS** Long tail disclosed: Top-50 coverage for the footer: 94.7%
+- **PASS** Coverage: Labeled tokens are 94.7% of all tokens in the latest week (warn under 80%)
+- **PASS** Big jump: Open share moved -3.7 points in the latest week (warn over 10)
 - **PASS** History restated: No past week's share moved more than 1 point
 - [ ] Dan: on the first Monday of the month, the top 5 match openrouter.ai/rankings (token totals within 1%)
 
 ## New models this week
 
-- liquid/d1-ultra-20261015: no company, no weights (no source)
+- liquid/d1-ultra-20261015: Liquid AI, closed (manual: https://openrouter.ai/api/v1/models/liquid/d1-ultra/endpoints (API only: catalog hugging_face_id is null, only provider is Liquid; LiquidAI Hugging Face has open d1-2B, d1-3B and d1-omni-600M but no d1-ultra; https://www.liquid.ai/blog/open-d1 opens only the small edge models))
 - openai/gpt-6.2-astra-20261117: OpenAI, closed (rule: labs.csv default for openai)
 - perplexity/pplx-decider-v1.3-20261112: Perplexity, open (rule: lab's Hugging Face account has https://huggingface.co/perplexity-ai/pplx-decider-v1.3 (same name))
 
 ## Blank registry fields
 
-- liquid/d1-ultra-20261015: company, weights, country, family, size
+- None
 
 ## Low-confidence labels to re-check monthly
 
-- baidu/ernie-5.5-flash-preview-20261110
 - inclusionai/ling-3.2-flash-20261113
 - qwen/qwen3-coder-plus
 - qwen/qwen3.5-flash-20260224
