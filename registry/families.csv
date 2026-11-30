@@ -92,3 +92,4 @@ pattern,family
 ^sentence-transformers/,MiniLM
 ^perplexity/pplx-embed,pplx-embed
 ^perplexity/pplx-decider,pplx-decider
+^liquid/d1,Liquid d1
