@@ -61,4 +61,4 @@
 - charts/task_mix_square.png
 - charts/task_mix_portrait.png
 
-Task snapshots saved so far: 11 (the task mix change column needs one from about 4 weeks earlier)
+Task snapshots saved so far: 12 (the task mix change column needs one from about 4 weeks earlier)

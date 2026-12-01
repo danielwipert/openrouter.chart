@@ -1,4 +1,4 @@
-# Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-30T23:40:24.980Z. Licensed under CC BY 4.0.
+# Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-01T03:47:23.162Z. Licensed under CC BY 4.0.
 period,label,partial,dimension,value,tokens,share,share_of_all
 2025-12-01,2025-12,False,company,Google,5726559306107,0.241773,0.220127
 2025-12-01,2025-12,False,company,xAI,4564446891523,0.192709,0.175456
