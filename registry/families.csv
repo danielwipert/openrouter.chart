@@ -42,6 +42,8 @@ pattern,family
 ^z-ai/glm-,GLM
 ^moonshotai/kimi,Kimi
 ^minimax/,MiniMax
+^amazon/ergo,Ergo
+^scaledown/,ScaleDown
 ^xiaomi/mimo-.*pro,MiMo Pro
 ^xiaomi/mimo-.*flash,MiMo Flash
 ^xiaomi/mimo-.*omni,MiMo Omni
