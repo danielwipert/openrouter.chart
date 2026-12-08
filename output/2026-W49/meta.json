@@ -6,19 +6,17 @@
   },
   "api_meta": [
     {
-      "as_of": "2026-12-07T23:40:28.017Z",
+      "as_of": "2026-12-08T02:56:27.865Z",
       "version": "v1",
       "start_date": "2025-12-08",
-      "end_date": "2026-12-06"
+      "end_date": "2026-12-07"
     }
   ],
   "raw_files": [
-    "raw/2026-12-07/app_rankings.json",
-    "raw/2026-12-07/fetch_summary.json",
-    "raw/2026-12-07/hf_sizes.json",
-    "raw/2026-12-07/hf_weights.json",
-    "raw/2026-12-07/models.json",
-    "raw/2026-12-07/rankings_daily_01.json",
-    "raw/2026-12-07/task_classifications.json"
+    "raw/2026-12-08/app_rankings.json",
+    "raw/2026-12-08/fetch_summary.json",
+    "raw/2026-12-08/models.json",
+    "raw/2026-12-08/rankings_daily_01.json",
+    "raw/2026-12-08/task_classifications.json"
   ]
 }
