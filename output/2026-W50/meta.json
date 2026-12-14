@@ -1,0 +1,22 @@
+{
+  "data_week": "2026-W50",
+  "window": {
+    "start": "2025-12-15",
+    "end": "2026-12-13"
+  },
+  "api_meta": [
+    {
+      "as_of": "2026-12-14T23:40:20.809Z",
+      "version": "v1",
+      "start_date": "2025-12-15",
+      "end_date": "2026-12-13"
+    }
+  ],
+  "raw_files": [
+    "raw/2026-12-14/app_rankings.json",
+    "raw/2026-12-14/fetch_summary.json",
+    "raw/2026-12-14/models.json",
+    "raw/2026-12-14/rankings_daily_01.json",
+    "raw/2026-12-14/task_classifications.json"
+  ]
+}
