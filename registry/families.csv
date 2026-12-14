@@ -12,6 +12,7 @@ pattern,family
 ^google/gemini-.*carbon,Gemini Carbon
 ^google/gemini-.*hydrogen,Gemini Hydrogen
 ^google/gemini-.*neon,Gemini Neon
+^google/gemini-decision,Gemini Decision
 ^google/gemini-embedding,Gemini Embedding
 ^google/gemma,Gemma
 ^openai/gpt-oss,gpt-oss

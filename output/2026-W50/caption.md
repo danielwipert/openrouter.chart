@@ -4,9 +4,9 @@ Templates are in captions/. Edit the wording before posting.
 
 ## weights_share
 
-Open-weight models now carry 72% of tokens on OpenRouter.
+Open-weight models now carry 68% of tokens on OpenRouter.
 
-That's down 2.5 points since last week. Open-weight models passed 50% in the week of Apr 27 and have stayed above it since. The peak in the last 52 weeks was 84%.
+That's down 6.9 points since last week. Open-weight models passed 50% in the week of Apr 27 and have stayed above it since. The peak in the last 52 weeks was 84%.
 
 What's driving it: DeepSeek, Z.ai and Moonshot AI lead the open-weight models this week.
 

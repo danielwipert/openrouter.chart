@@ -1,24 +1,23 @@
-# NOT READY TO POST (2026-W50)
+# READY TO POST (2026-W50)
 
-- **FAIL** Labels complete: Unknown weights: 0.38% of top-50 tokens, family: 0.00% of top-50 tokens, size: 0.38% of top-50 tokens. Fill in registry/models.csv for: google/gemini-decision-1-20261111, meta/muse-ember-1.1-20261208
+- **PASS** Labels complete: Zero unknown values on company, weights, country, family, release_date, price_tier, reasoning, input_type, size
 - **PASS** Sources complete: Every label has a source
 - **PASS** Same input, same output: Re-aggregating the same data gave identical numbers
-- **PASS** Long tail disclosed: Top-50 coverage for the footer: 88.1%
-- **PASS** Coverage: Labeled tokens are 88.1% of all tokens in the latest week (warn under 80%)
-- **PASS** Big jump: Open share moved -2.5 points in the latest week (warn over 10)
+- **PASS** Long tail disclosed: Top-50 coverage for the footer: 93.8%
+- **PASS** Coverage: Labeled tokens are 93.8% of all tokens in the latest week (warn under 80%)
+- **PASS** Big jump: Open share moved -6.9 points in the latest week (warn over 10)
 - **PASS** History restated: No past week's share moved more than 1 point
 - [ ] Dan: on the first Monday of the month, the top 5 match openrouter.ai/rankings (token totals within 1%)
 
 ## New models this week
 
 - google/gemini-decision-1-20261111: Google, closed (rule: labs.csv default for google)
-- meta/muse-ember-1.1-20261208: Meta, no weights (no source)
+- meta/muse-ember-1.1-20261208: Meta, closed (manual: https://letsdatascience.com/news/meta-releases-muse-ember-11-with-30-lower-token-prices-3861be25 (served only via Meta Model API, Muse Code and partner clouds; no Muse repos in any Meta Hugging Face account; Muse Ember weights kept private))
 - openai/gpt-6.3-astra-20261211: OpenAI, closed (rule: labs.csv default for openai)
 
 ## Blank registry fields
 
-- google/gemini-decision-1-20261111: family
-- meta/muse-ember-1.1-20261208: weights, size
+- None
 
 ## Low-confidence labels to re-check monthly
 
