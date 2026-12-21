@@ -1,32 +1,27 @@
-# NOT READY TO POST (2026-W51)
+# READY TO POST (2026-W51)
 
-- **FAIL** Labels complete: Unknown company: 0.01% of top-50 tokens, weights: 0.02% of top-50 tokens, country: 0.01% of top-50 tokens, family: 0.05% of top-50 tokens, size: 0.06% of top-50 tokens. Fill in registry/models.csv for: langchain/raven-1-20261208, mistralai/mistral-5-flash-20261217, mistralai/mistral-5-nano-20261217, prime-intellect/intellect-4-20261218, recursive/flint-v1.1-20261202, typesafe/jev-1.16-20261216
+- **PASS** Labels complete: Zero unknown values on company, weights, country, family, release_date, price_tier, reasoning, input_type, size
 - **PASS** Sources complete: Every label has a source
 - **PASS** Same input, same output: Re-aggregating the same data gave identical numbers
-- **PASS** Long tail disclosed: Top-50 coverage for the footer: 94.8%
-- **PASS** Coverage: Labeled tokens are 94.8% of all tokens in the latest week (warn under 80%)
-- **PASS** Big jump: Open share moved +7.1 points in the latest week (warn over 10)
+- **PASS** Long tail disclosed: Top-50 coverage for the footer: 95.0%
+- **PASS** Coverage: Labeled tokens are 95.0% of all tokens in the latest week (warn under 80%)
+- **PASS** Big jump: Open share moved +6.9 points in the latest week (warn over 10)
 - **PASS** History restated: No past week's share moved more than 1 point
 - [ ] Dan: on the first Monday of the month, the top 5 match openrouter.ai/rankings (token totals within 1%)
 
 ## New models this week
 
 - deepseek/deepseek-v4.1-flash-20261214: DeepSeek, open (catalog: hugging_face_id deepseek-ai/DeepSeek-V4.1-Flash-1214)
-- langchain/raven-1-20261208: no company, no weights (no source)
+- langchain/raven-1-20261208: LangChain, closed (manual: https://hol.org/blog/langchain-raven-1 (weights not released by LangChain; API-only, fine-tuned from open Qwen3.6-35B-A3B))
 - mistralai/mistral-5-flash-20261217: Mistral AI, open (catalog: hugging_face_id mistralai/NemoChonk-Flash-422B-A24B-Preview)
 - mistralai/mistral-5-nano-20261217: Mistral AI, open (catalog: hugging_face_id mistralai/NemoChonk-Nano-95B-A7B-Preview)
-- prime-intellect/intellect-4-20261218: no company, open (catalog: hugging_face_id PrimeIntellect/INTELLECT-4)
-- recursive/flint-v1.1-20261202: no company, open (catalog: hugging_face_id RecursiveSI/flint-v1.1)
-- typesafe/jev-1.16-20261216: TypeSafe AI, no weights (no source)
+- prime-intellect/intellect-4-20261218: Prime Intellect, open (catalog: hugging_face_id PrimeIntellect/INTELLECT-4)
+- recursive/flint-v1.1-20261202: Recursive, open (catalog: hugging_face_id RecursiveSI/flint-v1.1)
+- typesafe/jev-1.16-20261216: TypeSafe AI, closed (rule: labs.csv default for typesafe)
 
 ## Blank registry fields
 
-- langchain/raven-1-20261208: company, weights, country, family, size
-- mistralai/mistral-5-flash-20261217: family, size
-- mistralai/mistral-5-nano-20261217: family, size
-- prime-intellect/intellect-4-20261218: company, country, family
-- recursive/flint-v1.1-20261202: company, country, family
-- typesafe/jev-1.16-20261216: weights, size
+- None
 
 ## Low-confidence labels to re-check monthly
 

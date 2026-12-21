@@ -64,6 +64,8 @@ pattern,family
 ^mistralai/mistral-medium,Mistral Medium
 ^mistralai/mistral-small,Mistral Small
 ^mistralai/mistral-nemo,Mistral Nemo
+^mistralai/mistral-[0-9.]+-flash,Mistral Flash
+^mistralai/mistral-[0-9.]+-nano,Mistral Nano
 ^nvidia/nemotron-.*nano,Nemotron Nano
 ^nvidia/nemotron-.*super,Nemotron Super
 ^nvidia/nemotron-.*ultra,Nemotron Ultra
@@ -96,3 +98,6 @@ pattern,family
 ^perplexity/pplx-embed,pplx-embed
 ^perplexity/pplx-decider,pplx-decider
 ^liquid/d1,Liquid d1
+^langchain/raven,Raven
+^prime-intellect/intellect,INTELLECT
+^recursive/flint,Flint

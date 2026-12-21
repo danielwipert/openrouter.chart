@@ -6,7 +6,7 @@ Templates are in captions/. Edit the wording before posting.
 
 Open-weight models now carry 75% of tokens on OpenRouter.
 
-That's up 7.1 points since last week. Open-weight models passed 50% in the week of Apr 27 and have stayed above it since. The peak in the last 52 weeks was 84%.
+That's up 6.9 points since last week. Open-weight models passed 50% in the week of Apr 27 and have stayed above it since. The peak in the last 52 weeks was 84%.
 
 What's driving it: DeepSeek, Z.ai and NVIDIA lead the open-weight models this week.
 
@@ -17,10 +17,10 @@ Source: OpenRouter (openrouter.ai/rankings), as of Dec 21, 2026.
 
 ## company_leaderboard
 
-DeepSeek leads the named AI labs on OpenRouter with 59.6% of tokens (up 30.8 points vs 4 weeks ago).
+DeepSeek leads the named AI labs on OpenRouter with 59.5% of tokens (up 30.8 points vs 4 weeks ago).
 
 Top 5 for the week of Dec 14 to Dec 20, 2026:
-1. DeepSeek: 59.6% (up 30.8 points)
+1. DeepSeek: 59.5% (up 30.8 points)
 2. OpenAI: 5.9% (up 1.0 points)
 3. Anthropic: 5.7% (up 1.3 points)
 4. Z.ai: 5.2% (down 0.4 points)
