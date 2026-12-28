@@ -6,7 +6,7 @@ Templates are in captions/. Edit the wording before posting.
 
 Open-weight models now carry 80% of tokens on OpenRouter.
 
-That's up 5.4 points since last week. Open-weight models passed 50% in the week of Apr 27 and have stayed above it since. The peak in the last 52 weeks was 84%.
+That's up 4.3 points since last week. Open-weight models passed 50% in the week of Apr 27 and have stayed above it since. The peak in the last 52 weeks was 84%.
 
 What's driving it: DeepSeek, Tencent and Z.ai lead the open-weight models this week.
 
