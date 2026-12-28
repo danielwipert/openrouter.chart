@@ -11,6 +11,7 @@ pattern,family
 ^google/gemini-.*argon,Gemini Argon
 ^google/gemini-.*carbon,Gemini Carbon
 ^google/gemini-.*hydrogen,Gemini Hydrogen
+^google/gemini-.*helium,Gemini Helium
 ^google/gemini-.*neon,Gemini Neon
 ^google/gemini-decision,Gemini Decision
 ^google/gemini-embedding,Gemini Embedding
@@ -56,6 +57,7 @@ pattern,family
 ^meta/muse-spark,Muse Spark
 ^meta/muse-wonder,Muse Wonder
 ^meta/muse-ember,Muse Ember
+^meta/muse-glimmer,Muse Glimmer
 ^meta-llama/llama,Llama
 ^mistralai/codestral,Codestral
 ^mistralai/devstral,Devstral

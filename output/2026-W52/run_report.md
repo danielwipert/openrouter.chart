@@ -1,11 +1,11 @@
-# NOT READY TO POST (2026-W52)
+# READY TO POST (2026-W52)
 
-- **FAIL** Labels complete: Unknown weights: 0.02% of top-50 tokens, family: 0.02% of top-50 tokens, size: 0.02% of top-50 tokens. Fill in registry/models.csv for: google/gemini-helium-20261218, meta/muse-glimmer-1.5-20261218, moonshotai/kimi-k3.2-flash-20261221
+- **PASS** Labels complete: Zero unknown values on company, weights, country, family, release_date, price_tier, reasoning, input_type, size
 - **PASS** Sources complete: Every label has a source
 - **PASS** Same input, same output: Re-aggregating the same data gave identical numbers
-- **PASS** Long tail disclosed: Top-50 coverage for the footer: 94.1%
-- **PASS** Coverage: Labeled tokens are 94.1% of all tokens in the latest week (warn under 80%)
-- **PASS** Big jump: Open share moved +5.4 points in the latest week (warn over 10)
+- **PASS** Long tail disclosed: Top-50 coverage for the footer: 94.4%
+- **PASS** Coverage: Labeled tokens are 94.4% of all tokens in the latest week (warn under 80%)
+- **PASS** Big jump: Open share moved +4.3 points in the latest week (warn over 10)
 - **PASS** History restated: No past week's share moved more than 1 point
 - [ ] Dan: on the first Monday of the month, the top 5 match openrouter.ai/rankings (token totals within 1%)
 
@@ -15,19 +15,18 @@
 - anthropic/claude-sonnet-5.6-20261221: Anthropic, closed (rule: labs.csv default for anthropic)
 - google/gemini-helium-20261218: Google, closed (rule: labs.csv default for google)
 - meta/muse-glimmer-1.5-20261218: Meta, open (catalog: hugging_face_id meta-models/Muse-Glimmer-1.5-30B)
-- moonshotai/kimi-k3.2-flash-20261221: Moonshot AI, no weights (no source)
+- moonshotai/kimi-k3.2-flash-20261221: Moonshot AI, closed (manual: https://www.kimi.com/en/blog/kimi-k3-2-flash (low confidence: API-only for now; Moonshot AI promised open weights "in the coming weeks" on Dec 22, 2026, no date; total parameters not disclosed; switch to open, with the size tier from the Hugging Face parameter count, once they are on Hugging Face under moonshotai))
 - perplexity/pplx-decider-flash-v1.3-20261112: Perplexity, open (rule: lab's Hugging Face account has https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.3 (same name))
 - tencent/hy4.1-flash-20261224: Tencent, open (catalog: hugging_face_id tencent/Hy4.1-flash)
 
 ## Blank registry fields
 
-- google/gemini-helium-20261218: family
-- meta/muse-glimmer-1.5-20261218: family
-- moonshotai/kimi-k3.2-flash-20261221: weights, size
+- None
 
 ## Low-confidence labels to re-check monthly
 
 - minimax/minimax-m4-20261203
+- moonshotai/kimi-k3.2-flash-20261221
 - qwen/qwen3-coder-plus
 - qwen/qwen3.5-flash-20260224
 - qwen/qwen3.5-plus-20260216
@@ -35,7 +34,6 @@
 - qwen/qwen3.8-max-20260803
 - qwen/qwen3.8-max-20260902
 - z-ai/glm-5.3-flashx-20260918
-- z-ai/glm-5.4-20261202
 
 ## Charts
 
