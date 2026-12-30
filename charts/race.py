@@ -30,8 +30,10 @@ def race_table(weekly, dimension, stealth_value):
 
 
 def biggest_gainer(table, top):
-    """The top-six value whose share grew most: first 4 weeks vs last 4 weeks."""
-    before, after = table[top].head(4).mean(), table[top].tail(4).mean()
+    """The top-six value whose share grew most: first week vs latest week.
+
+    Single weeks, not averages, so the title's number matches the chart's label."""
+    before, after = table[top].iloc[0], table[top].iloc[-1]
     name = (after - before).idxmax()
     return name, before[name], after[name]
 
