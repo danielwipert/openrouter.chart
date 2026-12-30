@@ -87,7 +87,7 @@ Source: OpenRouter (openrouter.ai/rankings), as of Dec 28, 2026.
 
 ## company_race
 
-DeepSeek rose from 9% to 52% of OpenRouter tokens in a year.
+DeepSeek rose from 11% to 60% of OpenRouter tokens in a year.
 
 [One or two sentences on why it matters.]
 
@@ -96,7 +96,7 @@ Source: OpenRouter (openrouter.ai/rankings), as of Dec 28, 2026.
 
 ## family_race
 
-DeepSeek Flash went from almost nothing to 52% of OpenRouter tokens in a year.
+DeepSeek Flash went from almost nothing to 59% of OpenRouter tokens in a year.
 
 [One or two sentences on why it matters.]
 

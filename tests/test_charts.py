@@ -103,6 +103,19 @@ def test_race_table_adds_stealth_and_others_to_100():
     assert name == "OpenAI" and after > before
 
 
+def test_race_title_uses_the_same_latest_share_as_the_label():
+    shares = {"A": [0.10, 0.20, 0.20, 0.30, 0.40, 0.60],
+              "B": [0.90, 0.80, 0.80, 0.70, 0.60, 0.40]}
+    weeks = pd.date_range("2026-01-05", periods=6, freq="W-MON").strftime("%Y-%m-%d")
+    weekly = pd.DataFrame([
+        {"period": week, "dimension": "company", "value": name, "share": share}
+        for name, values in shares.items() for week, share in zip(weeks, values)])
+    spec = {"dimension": "company", "stealth_value": "Stealth (undisclosed)",
+            "title": "{name} rose from {before}% to {after}%",
+            "title_from_zero": "{name} from zero to {after}%", "title_flat": "{name} leads"}
+    assert race.title({"weekly": weekly, "monthly": None}, spec) == "A rose from 10% to 60%"
+
+
 def test_ranks_title_tells_a_story_that_is_on_the_chart():
     monthly = pd.DataFrame([
         {"period": p, "dimension": "family", "value": v, "share": s, "partial": False}
